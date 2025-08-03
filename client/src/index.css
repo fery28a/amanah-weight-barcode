@@ -1,0 +1,378 @@
+/*
+ * ==============================
+ * Global Styles
+ * ==============================
+ */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    background-color: #eef2f5;
+    color: #333;
+}
+
+h1, h2, h3, h4 {
+    color: #343a40;
+    font-weight: 600;
+}
+
+main {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0;
+}
+
+/*
+ * ==============================
+ * Header and Navigation
+ * ==============================
+ */
+
+header {
+    background-image: linear-gradient(to right, #007bff, #00c6ff);
+    color: white;
+    padding: 1.5rem 0;
+    margin-bottom: 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+}
+
+header .logo-container {
+    padding: 0 2rem;
+}
+
+header .logo-container h1 {
+    margin: 0;
+    font-size: 1.75rem;
+    color: white;
+    font-weight: 700;
+    letter-spacing: -1px;
+}
+
+header .logo-container p {
+    margin: 0.25rem 0 0;
+    font-size: 0.9rem;
+    color: #f0f0f0;
+}
+
+header nav {
+    padding: 0 2rem;
+}
+
+header nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    margin-left: 2rem;
+    padding: 8px 12px;
+    border-radius: 5px;
+    transition: all 0.2s ease;
+}
+
+header nav a:hover {
+    background-color: rgba(255, 255, 255, 0.15);
+}
+
+/*
+ * ==============================
+ * General Form & Buttons
+ * ==============================
+ */
+
+.form-container {
+    background-color: white;
+    padding: 1.5rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+    margin: 0 2rem 2rem;
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+}
+
+.form-container input {
+    flex: 1;
+    padding: 10px 15px;
+    border: 1px solid #ced4da;
+    border-radius: 5px;
+    font-size: 1rem;
+    transition: all 0.2s ease;
+}
+
+.form-container input.kode-item-input {
+    flex: none;
+    width: 150px;
+}
+
+.form-container input:focus {
+    outline: none;
+    border-color: #007bff;
+    box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.25);
+}
+
+button {
+    padding: 10px 20px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+button:disabled {
+    background-color: #ccc;
+    cursor: not-allowed;
+}
+
+.form-container button {
+    background-color: #28a745;
+}
+
+.form-container button:hover {
+    background-color: #218838;
+}
+
+/*
+ * ==============================
+ * Item List Page
+ * ==============================
+ */
+
+.item-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin: 0 2rem;
+}
+
+.item-card {
+    background-color: white;
+    padding: 1.5rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: all 0.2s ease;
+}
+
+.item-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 6px 6px 12px rgba(0, 0, 0, 0.1);
+}
+
+.item-details h4 {
+    margin: 0;
+    font-size: 1.25rem;
+}
+
+.item-details p {
+    margin: 0.25rem 0 0;
+    color: #6c757d;
+}
+
+.actions {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.actions button {
+    padding: 8px 15px;
+    font-size: 0.9rem;
+    border-radius: 5px;
+}
+
+.actions .edit-btn {
+    background-color: #ffc107;
+    color: #333;
+}
+
+.actions .edit-btn:hover {
+    background-color: #e0a800;
+}
+
+.actions .delete-btn {
+    background-color: #dc3545;
+    color: white;
+}
+
+.actions .delete-btn:hover {
+    background-color: #c82333;
+}
+
+/*
+ * ==============================
+ * Print Barcode Page
+ * ==============================
+ */
+
+.print-page-container {
+    padding: 0 2rem;
+}
+
+.print-layout {
+    display: flex;
+    gap: 2rem;
+    align-items: flex-start;
+}
+
+.print-layout .item-list-container {
+    flex: 0.8; /* Nilai diperkecil menjadi 0.8 */
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    max-height: 70vh;
+    overflow-y: auto;
+    padding-right: 1rem;
+}
+
+.print-layout .print-panel-container {
+    flex: 1.5; /* Kolom ini akan mengambil porsi 1.5 */
+    position: sticky;
+    top: 2rem;
+}
+
+.print-card-item {
+    background-color: white;
+    padding: 1rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.print-card-item:hover {
+    transform: scale(1.02);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+}
+
+.print-card-item.selected {
+    border: 2px solid #007bff;
+    box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.25);
+}
+
+.print-panel-slot {
+    background-color: white;
+    padding: 1.5rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+}
+
+.print-panel-slot h3 {
+    margin-top: 0;
+    margin-bottom: 1rem;
+    font-size: 1.25rem;
+}
+
+.print-panel-slot .slot-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1rem;
+}
+
+.print-panel-slot .slot-header button {
+    background-color: #dc3545;
+    padding: 6px 12px;
+    font-size: 0.85rem;
+}
+
+.print-panel-slot label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 500;
+}
+
+.print-panel-slot input {
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.barcode-preview {
+    margin-top: 1rem;
+    padding: 1rem;
+    border: 2px dashed #007bff;
+    border-radius: 5px;
+    text-align: center;
+}
+
+.barcode-preview svg {
+    width: 80%;
+    height: auto;
+}
+
+.print-panel-slot .print-button {
+    background-color: #007bff;
+    width: 100%;
+    margin-top: 1rem;
+}
+
+.item-select-actions {
+    margin-top: 0.5rem;
+    display: flex;
+    gap: 0.5rem;
+}
+
+/*
+ * ==============================
+ * Responsive Design
+ * ==============================
+ */
+
+@media (max-width: 992px) {
+    header {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 1rem 0;
+    }
+    header nav {
+        margin-top: 1rem;
+    }
+    header nav a {
+        margin-left: 0;
+        margin-right: 1.5rem;
+    }
+    main {
+        padding: 0 1rem 1rem;
+    }
+    .form-container, .item-list, .print-page-container {
+        margin: 0 1rem 1rem;
+    }
+    .print-layout {
+        flex-direction: column;
+    }
+    .print-layout .item-list-container {
+        max-height: none;
+        overflow-y: visible;
+        padding-right: 0;
+    }
+    .print-layout .print-panel-container {
+        position: static;
+        margin-top: 1rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .form-container {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+    .form-container input.kode-item-input {
+        width: 100%;
+    }
+    .form-container button {
+        width: 100%;
+    }
+}
